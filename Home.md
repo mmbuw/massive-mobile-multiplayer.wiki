@@ -7,4 +7,4 @@ Geplantes Feature in Google Play: http://www.engadget.com/2015/03/02/android-tv-
 
 # Skizze Systemarchitektur
 rot = unklar/offene Fragen
-![](https://raw.githubusercontent.com/wiki/mmbuw/massive-mobile-multiplayer/whiteboard.jpg)
+![](https://github.com/mmbuw/massive-mobile-multiplayer/wiki/whiteboard.jpg)
