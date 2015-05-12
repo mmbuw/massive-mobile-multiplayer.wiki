@@ -5,6 +5,8 @@ C't Artikel mit ähnlichem Ansatz: http://www.heise.de/ct/ausgabe/2015-7-Smartph
 
 Geplantes Feature in Google Play: http://www.engadget.com/2015/03/02/android-tv-uses-phones-as-gamepads/?ncid=rss_truncated
 
+"Curve"-Projekt von Julian Fietkau: https://www.inf.uni-hamburg.de/en/inst/ab/hci/projects/curve.html
+
 # Skizze Systemarchitektur
 rot = unklar/offene Fragen
 ![](https://github.com/mmbuw/massive-mobile-multiplayer/wiki/whiteboard.jpg)
