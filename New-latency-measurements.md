@@ -20,7 +20,28 @@ sudo evtest /dev/input/event3 > eventdumpfile<br>
 The two files were parsed with a python script and the timestamps compared.<br>
 
 Test case: 100 events (50 presses on shoot button) on Samsung Galaxy S3 Mini<br>
-Average latency: 0.66706 ms<br>
-Standard deviation: 0.3498767119077141 ms
+Average latency: 0.84197 ms<br>
+Standard deviation: 0.37471452986091813 ms
 
 # Event Device to Game Response
+Add the following function as a member of Player class (source: http://www.informit.com/articles/article.aspx?p=23618&seqNum=8:
+
+    void Player::print_time()
+    {
+        struct timeval tv;
+        struct tm* ptm;
+        char time_string[40];
+        
+        gettimeofday(&tv, NULL);
+        ptm = localtime(&tv.tv_sec);
+        strftime(time_string, sizeof(time_string), "%Y-%m-%d %H:%M:%S", ptm);
+        printf("%s.%06ld\n", time_stringg, tv.tv_usec);
+    }
+
+Function is called in Player::shoot() after the outline color has been set to white. In order to record the prints, **sudo ./build/mmm-ball > game_output** was used.
+
+From the previous data series, just the BTN_A 1 events make the player shoot (BTN_A 0 is just a reset). This results in 50 shots for the 100 events from the previous dataset. A Python script compared the timestamps to the timestamps of the corresponding event as shown by **sudo evtest /dev/input/event3 > event_output**.
+
+Average latency: 8.89302 ms
+Standard deviation: 4.665735943830407 ms
+        
