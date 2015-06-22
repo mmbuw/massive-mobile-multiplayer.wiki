@@ -4,6 +4,7 @@
 
 
 # From Touch to Socket Send
+To be evaluated
 
 # Network Time
 Ping to Raspberry on Samsung Galaxy S3 Mini<br>
@@ -24,7 +25,7 @@ Average latency: 0.84197 ms<br>
 Standard deviation: 0.37471452986091813 ms
 
 # Event Device to Game Response
-Add the following function as a member of Player class (source: http://www.informit.com/articles/article.aspx?p=23618&seqNum=8:
+Add the following function as a member of Player class (source: http://www.informit.com/articles/article.aspx?p=23618&seqNum=8):
 
     void Player::print_time()
     {
