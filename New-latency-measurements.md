@@ -2,9 +2,9 @@
 
 # Network Time
 Ping to Raspberry on Samsung Galaxy S3 Mini<br>
-ping -c 100 29.4.93.1
-min / avg / max / mdev
-3.479 / 19.482 / 36.285 / 4.234 ms
+ping -c 100 29.4.93.1<br>
+min / avg / max / mdev<br>
+3.479 / 19.482 / 36.285 / 4.234 ms<br>
 
 --> average one-way network latency is 19.482 ms / 2 = 9.741 ms
 
