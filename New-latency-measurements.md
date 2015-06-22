@@ -19,7 +19,7 @@ Time between package arrival at Raspberry and event timestamp.<br>
 **sudo evtest /dev/input/event3 > event_output**<br>
 The two files were parsed with a python script and the timestamps compared.<br>
 
-Test case: 100 events (50 presses on shoot button) on Samsung Galaxy S3 Mini<br>
+Test case: 100 events (50 presses on shoot button) on Samsung Galaxy S3 Mini<br><br>
 Average latency: 0.84197 ms<br>
 Standard deviation: 0.37471452986091813 ms
 
