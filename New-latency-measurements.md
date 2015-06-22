@@ -7,7 +7,7 @@
 
 # Network Time
 Ping to Raspberry on Samsung Galaxy S3 Mini<br>
-ping -c 100 29.4.93.1<br>
+**ping -c 100 29.4.93.1**<br>
 min / avg / max / mdev<br>
 3.479 / 19.482 / 36.285 / 4.234 ms<br>
 
@@ -15,8 +15,8 @@ min / avg / max / mdev<br>
 
 # Packet arrival to Event Device
 Time between package arrival at Raspberry and event timestamp.<br>
-sudo tcpdump -i wlan0 dst 29.4.93.1 and port 53000 > tcpdumpfile<br>
-sudo evtest /dev/input/event3 > eventdumpfile<br>
+**sudo tcpdump -i wlan0 dst 29.4.93.1 and port 53000 > tcp_output**<br>
+**sudo evtest /dev/input/event3 > event_output**<br>
 The two files were parsed with a python script and the timestamps compared.<br>
 
 Test case: 100 events (50 presses on shoot button) on Samsung Galaxy S3 Mini<br>
@@ -42,6 +42,6 @@ Function is called in Player::shoot() after the outline color has been set to wh
 
 From the previous data series, just the BTN_A 1 events make the player shoot (BTN_A 0 is just a reset). This results in 50 shots for the 100 events from the previous dataset. A Python script compared the timestamps to the timestamps of the corresponding event as shown by **sudo evtest /dev/input/event3 > event_output**.
 
-Average latency: 8.89302 ms
+Average latency: 8.89302 ms<br>
 Standard deviation: 4.665735943830407 ms
         
