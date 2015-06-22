@@ -1,7 +1,7 @@
 # From Touch to Socket Send
 
 # Network Time
-Ping to Raspberry on Samsung Galaxy S3 Mini
+Ping to Raspberry on Samsung Galaxy S3 Mini<br>
 ping -c 100 29.4.93.1
 min / avg / max / mdev
 3.479 / 19.482 / 36.285 / 4.234 ms
