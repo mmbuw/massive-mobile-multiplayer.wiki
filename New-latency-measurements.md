@@ -5,7 +5,7 @@
 # Measurement of single components
 ## From Touch to Socket Send
 As the monkeyrunner tool does not run on the Raspberry Pi, the following measurements were taken using a Wifi access point on a MSI GP70 notebook.
-A monkeyrunner (Jython) script was used to inject 100 touch events to the shoot button of the device. The corresponding event times were stored in a file. Furthermore, the output of  **sudo tcpdump -i wlan0 dst 10.42.0.1 and port 53000 > tcp_file** was saved. Another Python script evaluated the time differences between the touch injection and the arrival of the corresponding packet. In order to just measure the part on the device, an average ping time of 20.142 ms / 2 = 10.071 ms was substracted from the results.
+A monkeyrunner (Jython) script was used to inject 100 touch events to the frontend's shoot button. The corresponding event times were stored in a file. Furthermore, the output of  **sudo tcpdump -i wlan0 dst 10.42.0.1 and port 53000 > tcp_file** was saved. Another Python script evaluated the time differences between the touch injection and the arrival of the corresponding packet. In order to just measure the part on the device, an average ping time of 20.142 ms / 2 = 10.071 ms was substracted from the results.
 
 Average latency: 19.78582 ms<br>
 Standard deviation: 6.126744351701899 ms
