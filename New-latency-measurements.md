@@ -1,12 +1,12 @@
-# Camera mesaurements
+# Baseline camera mesaurements
 
 ![Latency](http://webuser.uni-weimar.de/~gibo7890/lfm/roboter.png)
 
-
-# From Touch to Socket Send
+# Measurement of single components
+## From Touch to Socket Send
 To be evaluated
 
-# Network Time
+## Network Time
 Ping to Raspberry on Samsung Galaxy S3 Mini<br>
 **ping -c 100 29.4.93.1**<br>
 min / avg / max / mdev<br>
@@ -14,7 +14,7 @@ min / avg / max / mdev<br>
 
 --> average one-way network latency is 19.482 ms / 2 = 9.741 ms
 
-# Packet arrival to Event Device
+## Packet arrival to Event Device
 Time between package arrival at Raspberry and event timestamp.<br>
 **sudo tcpdump -i wlan0 dst 29.4.93.1 and port 53000 > tcp_output**<br>
 **sudo evtest /dev/input/event3 > event_output**<br>
@@ -24,7 +24,7 @@ Test case: 100 events (50 presses on shoot button) on Samsung Galaxy S3 Mini<br>
 Average latency: 0.84197 ms<br>
 Standard deviation: 0.37471452986091813 ms
 
-# Event Device to Game Response
+## Event Device to Game Response
 Add the following function as a member of Player class (source: http://www.informit.com/articles/article.aspx?p=23618&seqNum=8):
 
     void Player::print_time()
