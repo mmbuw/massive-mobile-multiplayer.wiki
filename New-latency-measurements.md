@@ -17,7 +17,7 @@ min / avg / max / mdev<br>
 3.479 / 19.482 / 36.285 / 4.234 ms<br>
 
 --> average one-way network latency is 19.482 ms / 2 = 9.741 ms
-
+19.78582 ms
 ## Packet arrival to Event Device
 Time between package arrival at Raspberry and event timestamp.<br>
 **sudo tcpdump -i wlan0 dst 29.4.93.1 and port 53000 > tcp_output**<br>
@@ -49,4 +49,13 @@ From the previous data series, just the BTN_A 1 events make the player shoot (BT
 
 Average latency: 8.89302 ms<br>
 Standard deviation: 4.665735943830407 ms
-        
+
+## Summary
+Touch Event --> Socket send: 19.78582 ms<br>
+Socket Send --> Socket receive: 9.741 ms<br>
+Socket Receive --> Event device: 0.84197 ms<br>
+Event device --> Game Shoot: 8.89302 ms<br>
+
+Total: 39.26181 ms
+
+We may need to add another 1/60 s = 16.6 ms due to the refresh rate of the display. We assume the remaining time is needed by the device in order to register the touch event.
