@@ -59,3 +59,6 @@ Event device --> Game Shoot: 8.89302 ms<br>
 Total: 39.26181 ms
 
 We may need to add another 1/60 s = 16.6 ms due to the refresh rate of the display. We assume the remaining time is needed by the device in order to register the touch event.
+
+## Touch screen latency
+http://developer.sonymobile.com/2014/07/02/understanding-touch-responsiveness-touchscreen-technology-series-2/
