@@ -1,5 +1,6 @@
 # Notes
 **13.05.2015** Merged branch SFML2-Port into master as SFML 1.6 version of our applications are not needed anymore, please use master branch again from now on  -- Tim
+**26.06.2015** Deleted branch controllerRework as it was fully merged into master some weeks ago -- Tim
 
 # Related Work
 CodeSpace: mobile devices as virtual pointers: http://andrewbragdon.com/code-space_home.asp
