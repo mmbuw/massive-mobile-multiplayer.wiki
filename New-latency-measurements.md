@@ -63,5 +63,5 @@ We may need to add another 1/60 s = 16.6 ms due to the refresh rate of the displ
 ![Latency Pipeline](http://webuser.uni-weimar.de/~lopa1693/mmm/lat_pipeline.jpg)
 
 ## Touch screen latency
-http://developer.sonymobile.com/2014/07/02/understanding-touch-responsiveness-touchscreen-technology-series-2/
+http://developer.sonymobile.com/2014/07/02/understanding-touch-responsiveness-touchscreen-technology-series-2/<br>
 http://www.digitaltrends.com/computing/google-touchbot-chrome-android-lag/
