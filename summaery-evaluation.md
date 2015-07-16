@@ -17,7 +17,7 @@ Points blue: 103<br>
 Points red: 39
 
 Number of connections: 55<br>
-Average connection time: 319,85 seconds<br>
+Average connection time: 319.85 seconds<br>
 Longest connection time: 991 seconds
 
 ## Total
