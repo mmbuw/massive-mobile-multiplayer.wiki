@@ -29,4 +29,8 @@ Number of games: 143<br>
 Points blue: 411<br>
 Points red: 377
 
-<br><br>More information to be processed.
+Number of connections: 322<br>
+Average connection time: 305.76 seconds<br>
+Longest connection time: 2106 seconds
+
+Maximum number of players at the same time: 13
