@@ -7,10 +7,18 @@ Number of games: 119<br>
 Points blue: 308<br>
 Points red: 338
 
+Number of connections: 267<br>
+Average connection time: 291.67 seconds<br>
+Longest connection time: 2106 seconds
+
 ## Saturday, July 11
 Number of games: 24<br>
 Points blue: 103<br>
 Points red: 39
+
+Number of connections: 55<br>
+Average connection time: 319,85 seconds<br>
+Longest connection time: 991 seconds
 
 ## Total
 Number of games: 143<br>
