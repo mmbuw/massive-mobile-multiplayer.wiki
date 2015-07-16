@@ -2,5 +2,19 @@
 <a href="http://domino-tim.de/mmm/feedbackRaspberry" target="_blank">Feedback data of Raspberry Pi</a>
 
 # Logfile statistics
-Team Blue won 411 - 377.
-More information to be processed.
+## Friday, July 10
+Number of games: 119<br>
+Points blue: 308<br>
+Points red: 338
+
+## Saturday, July 11
+Number of games: 24<br>
+Points blue: 103<br>
+Points red: 10
+
+## Total
+Number of games: 143<br>
+Points blue: 411<br>
+Points red: 377
+
+<br><br>More information to be processed.
