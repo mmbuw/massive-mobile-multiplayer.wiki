@@ -10,7 +10,7 @@ Points red: 338
 ## Saturday, July 11
 Number of games: 24<br>
 Points blue: 103<br>
-Points red: 10
+Points red: 39
 
 ## Total
 Number of games: 143<br>
