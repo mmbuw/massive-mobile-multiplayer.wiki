@@ -8,6 +8,7 @@ Points blue: 308<br>
 Points red: 338
 
 Number of connections: 267<br>
+Unique MAC addresses: 75<br>
 Average connection time: 291.67 seconds<br>
 Longest connection time: 2106 seconds
 
@@ -19,6 +20,7 @@ Points blue: 103<br>
 Points red: 39
 
 Number of connections: 55<br>
+Unique MAC addresses: 26<br>
 Average connection time: 319.85 seconds<br>
 Longest connection time: 991 seconds
 
@@ -30,6 +32,7 @@ Points blue: 411<br>
 Points red: 377
 
 Number of connections: 322<br>
+Unique MAC addresses: 83<br>
 Average connection time: 305.76 seconds<br>
 Longest connection time: 2106 seconds
 
