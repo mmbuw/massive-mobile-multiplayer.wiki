@@ -1,7 +1,3 @@
-# Baseline camera mesaurements
-
-![Latency](http://webuser.uni-weimar.de/~gibo7890/lfm/roboter.png)
-
 # Measurement of single components
 ## From Touch to Socket Send
 As the monkeyrunner tool does not run on the Raspberry Pi, the following measurements were taken using a Wifi access point on a MSI GP70 notebook.
